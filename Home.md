@@ -149,3 +149,48 @@ CONFIG OPTIONS
 	        vertx - HTTP client: VertX client 3.2.4. JSON processing: Jackson 2.8.9
 	        google-api-client - HTTP client: Google API client 1.23.0. JSON processing: Jackson 2.8.9
 ```
+
+
+### GO 
+
+```
+(book) ~/w/I/q/qeaas-api-swagger ❯❯❯ swagger-codegen config-help -l go |less
+
+CONFIG OPTIONS
+        packageName
+            Go package name (convention: lowercase). (Default: swagger)
+
+        hideGenerationTimestamp
+            hides the timestamp when files were generated (Default: true)
+
+        packageVersion
+            Go package version. (Default: 1.0.0)
+
+```
+### scala
+```
+(book) ~/w/I/q/qeaas-api-swagger ❯❯❯ swagger-codegen config-help -l scala
+
+CONFIG OPTIONS
+	sortParamsByRequiredFlag
+	    Sort method arguments to place required parameters before optional parameters. (Default: true)
+
+	ensureUniqueParams
+	    Whether to ensure parameter names are unique in an operation (rename parameters that are not). (Default: true)
+
+	allowUnicodeIdentifiers
+	    boolean, toggles whether unicode identifiers are allowed in names or not, default is false (Default: false)
+
+	modelPackage
+	    package for generated models
+
+	apiPackage
+	    package for generated api classes
+
+	sourceFolder
+	    source folder for generated code
+
+	modelPropertyNaming
+	    Naming convention for the property: 'camelCase', 'PascalCase', 'snake_case' and 'original', which keeps the original name (Default: camelCase)
+
+```
